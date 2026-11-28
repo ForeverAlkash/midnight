@@ -2,7 +2,7 @@
 
 A [quickshell](https://quickshell.outfoxxed.me) theme for my [rice](https://github.com/ForeverAlkash/rice) — a Prism fork (Hyprland shell) with a JSON theme engine.
 
-Deep blue glass: translucent panels over the frosted wallpaper (the shell enables Hyprland blur for its own panels while the theme is on), big radii, blue outlines, a blue→purple gradient, Figtree.
+Deep blue glass: translucent panels over the frosted wallpaper (the shell enables Hyprland blur for its own panels while the theme is on), big radii, blue outlines, a blue→purple gradient, Figtree. It restyles Hyprland's windows to match: 14 px rounding, a 1 px blue gradient border, no shadow.
 
 | | |
 |---|---|
